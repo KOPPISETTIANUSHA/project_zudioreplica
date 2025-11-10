@@ -1,0 +1,286 @@
+*{
+    margin:0%;
+}
+   header {
+    width: 100%;
+    height: 40px; /* your navbar height */
+    background-color: black;
+    left: 0;
+    z-index: 1000;
+}
+nav .primary
+{
+ color:white;
+ text-align: center;
+ text-transform: uppercase;
+ padding-top:10px;
+ font-size: 10px;
+}
+.one{
+    height:100px;
+    width: 450px;
+    display: grid;
+    place-items: center;
+}
+.secondary{
+    display: flex;
+     margin-top: 9px;
+     background-color: rgb(253, 253, 253);
+}
+.two{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:100px;
+    width:72%;
+    a{
+        text-decoration: none;
+        color:rgb(20, 20, 20);
+        font-size: 1.3rem;
+        padding-left:40px;
+    }
+   a:hover{
+    text-decoration: underline;
+   }
+}
+.footer{ 
+    height:230px;
+    width:100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:20px;
+    padding: 40px;
+    place-items: center;
+    
+}
+.footer h5{
+    color:white;
+    font-size: 1.5rem;
+    padding-left: 90px;
+    margin-bottom: 20px;
+    
+}
+.footer p{
+    color:white;
+     padding-left: 90px;
+     margin-bottom: 20px;
+}
+.footer a,h4{
+    gap:10px;
+    color:rgba(255, 255, 255, 0.822);
+    font-size: 1.1rem;  
+    margin-bottom: 20px; 
+}
+.footer h6{
+    color:white;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+.grid1 a{
+    height:40px;
+    padding-left: 150px;
+    margin-bottom: 20px;
+}
+.grid1 h6{
+    padding-left: 100px;
+    
+}
+.purchase {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.primary h1{
+    color:white;
+    background-color: black;
+    text-align: center;
+}
+.about{
+    height:100vh;
+    width: 90%;
+    display: flex;;
+   text-align: center;
+   align-items: center;
+   margin: 0px auto;   
+   gap:30px;
+}
+.about-image{
+    height:500px;
+    width: 30%;
+    padding-left: 50px;
+    margin-left: 40px;
+    border-radius: 20px ;
+}
+.about-data{
+    width: 40%;
+    height: 500px;
+     border-radius: 40px ;
+     margin-left: 150px;
+}
+.about-image img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 40px;
+}
+.about-data h2{
+    font-size:2.5rem;
+}
+.about-data p{
+    font-size: 1.5rem;
+} 
+.franchise {
+  padding: 70px 20px;
+  background: #fffbe9;
+  text-align: center;
+}
+
+.franchise h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.franchise p {
+  color: #444;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.franchise-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: left;
+}
+
+.franchise-benefits h3 {
+  margin-bottom: 15px;
+}
+
+.franchise-benefits ul {
+  list-style: none;
+  padding: 0;
+}
+
+.franchise-benefits li {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  position: relative;
+  padding-left: 25px;
+}
+
+.franchise-benefits li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: green;
+}
+
+.franchise-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.franchise-form input,
+.franchise-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.franchise-form button {
+  background: black;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.franchise-form button:hover {
+  background: #333;
+}
+@media (max-width: 1024px) {
+  .secondary {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .two {
+    flex-wrap: wrap;
+    height: auto;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .two a {
+    padding: 10px;
+    font-size: 1.1rem;
+  }
+
+  .footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 30px;
+    height: auto;
+  }
+
+  .grid1, .grid2, .grid {
+    padding: 0;
+    text-align: center;
+  }  
+  }
+
+@media (max-width: 767px) {
+  header {
+    height: auto;
+  }
+
+  .primary h1 {
+    font-size: 0.8rem;
+    padding: 5px;
+  }
+
+  .secondary {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5px;
+  }
+
+  .two {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    width: 100%;
+  }
+
+  .two a {
+    font-size: 1rem;
+    padding: 8px 0;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    height: auto;
+    text-align: center;
+  }
+
+  .footer h5, .footer p, .footer a, .footer h4, .footer h6 {
+    padding-left: 0 !important;
+    text-align: center;
+  }
+
+  .grid1 a {
+    padding-left: 0;
+  }
+  .franchise-grid {
+    grid-template-columns: 1fr; /* stack on mobile */
+  }
+}
+
